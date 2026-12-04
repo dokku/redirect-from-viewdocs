@@ -19,5 +19,5 @@ jobs:
       - name: Push to dokku
         uses: dokku/github-action@master
         with:
-          git_remote_url: 'ssh://dokku@dokku.com/redirect-from-viewdocs'
+          git_remote_url: 'ssh://dokku@new.dokku.com/redirect-from-viewdocs'
           ssh_private_key: ${{ secrets.SSH_PRIVATE_KEY }}
